@@ -1,0 +1,129 @@
+# ==============================
+# Python
+# ==============================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.nox/
+venv/
+.venv/
+env/
+ENV/
+.python-version
+
+# ==============================
+# Node / JavaScript
+# ==============================
+node_modules/
+.npm/
+.pnpm-store/
+.yarn/
+.next/
+.nuxt/
+dist/
+coverage/
+
+# ==============================
+# Go
+# ==============================
+*.exe
+*.dll
+*.so
+*.dylib
+*.test
+coverage.out
+vendor/
+
+# ==============================
+# Hyperledger Fabric generated data
+# ==============================
+**/fabric-samples/
+**/organizations/
+**/crypto-config/
+**/channel-artifacts/
+**/system-genesis-block/
+**/wallets/
+**/wallet/
+**/msp/
+**/keystore/
+**/tmp/
+**/bin/
+**/build/
+**/secure-backups/
+**/staging/
+
+# ==============================
+# Credentials and certificates
+# ==============================
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*_sk
+*.p12
+*.pfx
+*.jks
+*.crt
+*.cer
+*.csr
+*.der
+*.kubeconfig
+
+# ==============================
+# Archives and backups
+# ==============================
+*.zip
+*.gz
+*.tar
+*.tgz
+*.7z
+*.rar
+*.bak
+*.bak_*
+*.old
+*.orig
+*.swp
+*~
+
+# ==============================
+# Logs and temporary files
+# ==============================
+*.log
+*.pid
+*.seed
+*.tmp
+*.temp
+.DS_Store
+Thumbs.db
+
+# ==============================
+# IDE and OS
+# ==============================
+.vscode/
+.idea/
+*.iml
+
+# ==============================
+# ML generated artifacts
+# ==============================
+*.pkl
+*.pickle
+*.joblib
+*.onnx
+*.pt
+*.pth
+*.h5
+*.keras
+*.model
+
+# ==============================
+# Local environment / secrets
+# ==============================
+.secrets/
+secrets/
